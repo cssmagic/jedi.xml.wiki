@@ -16,4 +16,6 @@
 
 #### 后续设置
 
-进入 IDE 的 `Preference` → `Editor` → `Colors & Fonts`，根据你自己的喜好，调整 `General`、`Language Defaults` 和 `Custom` 的设置，以获得更好的代码着色效果。
+1. 进入 IDE 的 `Preference` → `Editor` → `Colors & Fonts` 面板。
+
+2. 根据你自己的喜好，调整 `General`、`Language Defaults` 和 `Custom` 的设置，以获得更好的代码着色效果。
