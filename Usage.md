@@ -1,6 +1,6 @@
 #### 前提
 
-* 适用于 WebStorm 和 PhpStorm，以下说明以这两款 IDE 为准。
+* 本项目适用于 WebStorm 和 PhpStorm，以下说明以这两款 IDE 为准。
 * 理论上也适用于 JetBrains 出品的其它 IDE，但没有测试过。
 
 #### 安装
