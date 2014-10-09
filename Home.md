@@ -1,1 +1,1 @@
-Welcome to the jedi.xml wiki!
+* [Usage](https://github.com/cssmagic/jedi.xml/wiki/Usage)
