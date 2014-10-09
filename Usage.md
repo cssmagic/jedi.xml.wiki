@@ -5,11 +5,15 @@
 
 #### 安装
 
-1. 下载最新版的 `jedi.xml` 文件。
+1. Fork 本项目并克隆到本地（或单独下载最新版的 `jedi.xml` 文件）。
 
-2. 根据你的操作系统，把 `jedi.xml` 放到以下路径（如果已存在同名文件则覆盖）：
+2. 检查你的操作系统类型，把 `jedi.xml` 文件复制到以下相应路径（如果已存在同名文件则覆盖）：
     * Mac OS X： `~/Library/Preferences/WebIde{version}/filetypes`
     * Windows 7： `C:\Users\{your_name}\.WebIde{version}\config\filetypes`
     * Windows XP： `C:\Documents and Settings\{your_name}\.WebIde{version}\config\filetypes`
 
 3. 重新启动 IDE，即可。
+
+#### 后续设置
+
+进入 IDE 的 `Preference` → `Editor` → `Colors & Fonts`，根据你自己的喜好，调整 `General`、`Language Defaults` 和 `Custom` 的设置，以获得更好的代码着色效果。
